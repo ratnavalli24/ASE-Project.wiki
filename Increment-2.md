@@ -128,41 +128,105 @@ https://www.creative-tim.com/bootstrap-theme Increment report
 
 **Existing Services/REST API**
 
-Google GeoLocation API
+1)Google GeoLocation API
 
-OpenWeatherMap API
+2)OpenWeatherMap API
 
-UClassify Sentiment Analysis API
+3)UClassify Sentiment Analysis API
 
-Translate YANDEX API
+4)Translate YANDEX API
 
-Clarifai Visual Recognition API
+5)Clarifai Visual Recognition API
 
 **Detail Design of Features (using tools)**
 
 **Wireframes:**
 
+**Login Wireframe:**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Wireframe.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Wireframe%202.PNG)
+
 **Architecture Diagram:**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Architecture%20diagram.PNG)
 
 **Sequence Diagram:**
 
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Sequence%20Diagram.PNG)
+
 **Sequence diagram of User Register and Login**
 
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Sequence%20Diagram%202.PNG)
+
 **Class Diagram:**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Class%20Diagram.PNG)
 
 **Testing**
 
 **Unit testing**
 
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Test%20cases.PNG)
+
 **Performance testing**
 
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Karma.config)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Test%20Cases.js%20Page.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Execution%20of%20Test%20Case.PNG)
+
 **Implementation & Deployement (using Android/Angular.js/Bootstrap)**
+
+Login/Register Page:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login-Register.PNG)
+
+Login Page:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Page.PNG)
+
+Firebase Authentication:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Firebase%20Authentication.PNG)
+
+Home Page:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Home%20Page.PNG)
+
+Step 1) Visual Recognition:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Visual%20Recognition.PNG)
+
+Step 2) Alert:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Image%20Uploaded.PNG)
+
+Step 3) Clarifai:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Clarifai%20Api.PNG)
+
+Sentiment Analysis/ Translate/ Weather API:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/All%20Apis.PNG)
+
+Google Geo Location Api:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Geo%20Location.PNG)
 
 **Project Management:** 
 
 Following are the screenshots of the Issues and Burndown chart in ZENHUB:
 
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Zenhub%202.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Zenhub%201.PNG)
+
 Implementation status report:
+
+![]()
 
 **Work completed:** 
 
@@ -186,5 +250,10 @@ Issues/Concerns
 
 **Bibliography** 
 
+www.stackoverflow.com
+
+www.youtube.com
+
+www.ionicframework.com
 
 
