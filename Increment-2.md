@@ -1,1 +1,137 @@
-.
+**PROJECT TITLE : THE ROVER** 
+
+Module : Travel and Tourism 
+
+**PROJECT TEAM : 8**
+
+MEMBER 1 : AVASARALA, RATNAVALLI (2)
+
+MEMBER 2 : THOUTULA, SINDHUJA (43)
+
+MEMBER 3 : JYOSHI, HARISH CHANDRA (9)
+
+MEMBER 4 : KOLLA, SAI NAGARJUNA (12)
+
+**1.Introduction:**
+
+**2. Project Goal and Objectives:**
+
+**2.1 Motivation:**
+
+To provide the travel assistance to travellers in planning the tour, acquiring accommodation and the transportation facilities and also to overcome the difficulties faced by them like the language barrier and the restaurant/food availabilities, search for the tourist attractions has motivated us to develop an app with all the requirements integrated with augmented Reality, which would help them to give a best travel experience.
+
+**2.2 Significance/uniqueness:**
+ 
+This system has all the travel support and guidance options with augmented reality feature integrated in a single platform.
+
+**2.3 Objective:**
+
+Our idea is to develop a web application for a particular tourist attraction and implement augmented reality on it for a better tourist experience by integrating various facilities on a single platform.
+
+**2.4  System Features:** 
+
+•The user can login using any social networking sites like google or facebook or create an account and get assistance about the places he is planning to have a tour.
+
+•Using Augmented Reality get the instant Text Translation of any text to their native languages.
+
+•Acquire the shortest distance suggestions, Transportation facilities available, estimated time of reaching and the nearby restaurants and the accommodations along their way to destination.
+
+•Gets to know the historical and the cultural information of a monument or a place and also how would they appear in a different season or in the past years.
+
+•Travellers will never get bored during their long drives by playing  educational games about their destinations.
+
+•Obtain the weather Forecast even before reaching the destination in an interactive way with augmented reality feature.
+
+**3. First Increment Report:**
+
+**3.1 REST Services:**
+
+Google Maps API
+
+OpenWeatherMap API.
+
+Knowledge Graph Search API
+
+**3.2 Detailed Design of Features**
+
+**Wireframes:**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/1.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/2.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/3.PNG)
+
+**Architecture Diagram:**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/4.PNG)
+
+**Sequence Diagram:**
+
+**Sequence diagram of User Register and Login**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/5.PNG)
+ 
+**Class Diagram:**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/6.PNG)
+
+**3.3 Testing:**
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/7.PNG)
+
+**3.4 Implementations:**
+
+Screenshots of the Web application:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/8.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/9.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/10.PNG)
+
+ **3.5 Deployment** 
+
+Screenshots of the app deployed into Android Emulator
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/11.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/12.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/13.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/14.PNG)
+
+**3.6 Project Management:**
+
+Following are the screenshots of the Issues and Burndown chart in ZENHUB
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/15.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/16.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/17.PNG)
+  
+Work to be Done in ZenHub:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/18.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/19.PNG)
+  
+**3.7 Bibilography:**
+
+https://stackoverflow.com/questions/5806220/how-to-connect-to-my-http-localhost-web-server-from-android-emulator-in-eclips
+
+https://www.creative-tim.com/bootstrap-theme Increment report
+
+**Second Increment Report**
+
+**Existing Services/REST API**
+
+`Google GeoLocation API`
+`OpenWeatherMap API`
+`UClassify Sentiment Analysis API`
+`Translate YANDEX API`
+`Clarifai Visual Recognition API`
+
+
