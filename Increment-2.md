@@ -128,15 +128,31 @@ https://www.creative-tim.com/bootstrap-theme Increment report
 
 **Existing Services/REST API**
 
-1)Google GeoLocation API
+In this increment we made use of the following APIs:
 
-2)OpenWeatherMap API
+1)The Google Maps GeoLocation API:
 
-3)UClassify Sentiment Analysis API
+A successful geolocation request will return a JSON-formatted response defining a location and radius.
 
-4)Translate YANDEX API
+Location: The user’s estimated latitude and longitude, in degrees. Contains one latitude and one longitude subfield.
 
-5)Clarifai Visual Recognition API
+Accuracy: The accuracy of the estimated location, in meters. This represents the radius of a circle around the given location.
+
+2)OpenWeatherMap API:
+
+It is used to predict the weather in a particular place, depending on which one can plan a tour. 
+
+3)UClassify Sentiment Analysis API:
+
+UClassify API is a machine learning web service API used to create and share the classifiers, i.e for the free text classification.
+
+4)Translate YANDEX API:
+
+This API supports more than 90 languages and can translate separate words or complete texts. We used this API to translate in a mobile app or web service for end users.
+
+5)Clarifai Visual Recognition API:
+
+This API has got the Camera feature in it through which it is possible to capture things and know the particulars about it which would be a great comfort to a travel person during his travel time. 
 
 **Detail Design of Features (using tools)**
 
@@ -144,7 +160,11 @@ https://www.creative-tim.com/bootstrap-theme Increment report
 
 **Login Wireframe:**
 
+Login Activity Performed:
+
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Wireframe.PNG)
+
+**Wireframe of the Page using APIs:**
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Wireframe%202.PNG)
 
@@ -166,17 +186,56 @@ https://www.creative-tim.com/bootstrap-theme Increment report
 
 **Testing**
 
+The unit tests are performed using karma and jasmine plugins in webstorm.
+
+1.We have written 3 unit test cases for the login page using karma and jasmine framework.
+
+2.Navigate to the Ionic project and go to the node_modules folder.
+
+3.Install the karma and jasmine modules.
+
+4.Now create karma.conf JS file using.
+
+5.Add the files of source and test cases into the karma config file.
+
+6.Now create three test cases in angular js file.
+
+7.We have created test cases for username and password to check if the username is empty, password is empty and both username , password is empty.
+
+8.Test cases are executed through the karma.conf.js file and results are executed in the console
+
 **Unit testing**
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Test%20cases.PNG)
-
-**Performance testing**
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Karma.config)
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Test%20Cases.js%20Page.PNG)
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Execution%20of%20Test%20Case.PNG)
+
+**Performance Testing**:
+
+1.Installed the YSlow extension for chrome browser and started the application.
+
+2.We can see the results, grades and statistics of the application from the Yslow.
+
+Graded C in Login Page:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/a.PNG)
+
+Login Page Statistical Report:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/b.PNG)
+
+Graded C in Home Page:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/c.PNG)
+
+Home Page Statistical Report:
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/d.PNG)
+
 
 **Implementation & Deployement (using Android/Angular.js/Bootstrap)**
 
