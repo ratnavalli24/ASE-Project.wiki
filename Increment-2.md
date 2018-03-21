@@ -56,67 +56,67 @@ Knowledge Graph Search API
 
 **Wireframes:**
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/1.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/1.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/2.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/2.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/3.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/3.PNG)
 
 **Architecture Diagram:**
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/4.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/4.PNG)
 
 **Sequence Diagram:**
 
 **Sequence diagram of User Register and Login**
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/5.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/5.PNG)
  
 **Class Diagram:**
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/6.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/6.PNG)
 
 **3.3 Testing:**
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/7.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/7.PNG)
 
 **3.4 Implementations:**
 
 Screenshots of the Web application:
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/8.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/8.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/9.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/9.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/10.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/10.PNG)
 
  **3.5 Deployment** 
 
 Screenshots of the app deployed into Android Emulator
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/11.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/11.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/12.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/12.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/13.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/13.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/14.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/14.PNG)
 
 **3.6 Project Management:**
 
 Following are the screenshots of the Issues and Burndown chart in ZENHUB
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/15.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/15.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/16.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/16.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/17.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/17.PNG)
   
 Work to be Done in ZenHub:
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/18.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/18.PNG)
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Documentation/Screenshots/19.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/19.PNG)
   
 **3.7 Bibilography:**
 
