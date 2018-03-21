@@ -128,10 +128,63 @@ https://www.creative-tim.com/bootstrap-theme Increment report
 
 **Existing Services/REST API**
 
-`Google GeoLocation API`
-`OpenWeatherMap API`
-`UClassify Sentiment Analysis API`
-`Translate YANDEX API`
-`Clarifai Visual Recognition API`
+Google GeoLocation API
+
+OpenWeatherMap API
+
+UClassify Sentiment Analysis API
+
+Translate YANDEX API
+
+Clarifai Visual Recognition API
+
+**Detail Design of Features (using tools)**
+
+**Wireframes:**
+
+**Architecture Diagram:**
+
+**Sequence Diagram:**
+
+**Sequence diagram of User Register and Login**
+
+**Class Diagram:**
+
+**Testing**
+
+**Unit testing**
+
+**Performance testing**
+
+**Implementation & Deployement (using Android/Angular.js/Bootstrap)**
+
+**Project Management:** 
+
+Following are the screenshots of the Issues and Burndown chart in ZENHUB:
+
+Implementation status report:
+
+**Work completed:** 
+
+Description
+
+Responsibility (Task, Person)
+
+Time taken (#hours)
+
+Contributions (members/percentage)
+
+**Work to be completed**
+
+Description
+
+Responsibility (Task, Person)
+
+Time to be taken (estimated #hours)
+
+Issues/Concerns
+
+**Bibliography** 
+
 
 
