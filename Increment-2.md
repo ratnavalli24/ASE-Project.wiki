@@ -22,7 +22,7 @@ To provide the travel assistance to travellers in planning the tour, acquiring a
 
 **2.2 Significance/uniqueness:**
  
-This system has all the travel support and guidance options with augmented reality feature integrated in a single platform.
+This system has all the travel support and guidance options with augmented reality feature integrated on a single platform.
 
 **2.3 Objective:**
 
