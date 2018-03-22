@@ -259,7 +259,7 @@ Contributions (members/percentage): Ratnavalli-50%, Sindhuja-50%
 
 **Time taken (#hours):** 4days 
 
-**Contributions (members/percentage):** Sindhuja - 100%
+**Contributions (members/percentage):** Ratnavalli - 100%
 
 **Translate YANDEX API:** This API here is used for the text translation from one language to any which is the basic essential need for any traveller.
 
@@ -267,7 +267,7 @@ Contributions (members/percentage): Ratnavalli-50%, Sindhuja-50%
 
 **Time taken (#hours):** 3days
 
-**Contributions (members/percentage):** Ratnavalli - 100% 
+**Contributions (members/percentage):** Sindhuja - 100% 
 
 **Uclassify Sentiment Analysis API:** Adds the sentiment analysis feature to the application.
 
