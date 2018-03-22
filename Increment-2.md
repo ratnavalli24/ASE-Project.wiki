@@ -303,7 +303,7 @@ Contributions (members/percentage): Ratnavalli-50%, Sindhuja-50%
 
 **Contributions (members/percentage):** Sindhuja- 50%, Harish - 50%
 
-**Firebase Authentication:** Ratnavalli- 50%, Sindhuja- 50%
+**Firebase Authentication:** Ratnavalli- 50%, Nagarjuna- 50%
 
 **Documentation:** Equally shared among all the 4 team members.
 
