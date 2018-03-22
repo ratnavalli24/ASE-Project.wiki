@@ -201,7 +201,7 @@ Here we made use of **Clarifai** visual recognition API where we used the camera
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Image%20Uploaded.PNG)
 
-Step 3) Prediction performed using the Clarifai API: 
+**Step 3) Prediction performed using the Clarifai API:** 
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Clarifai%20Api.PNG)
 
