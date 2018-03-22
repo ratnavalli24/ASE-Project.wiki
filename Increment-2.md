@@ -233,17 +233,17 @@ Following are the screenshots of the Issues and Burndown chart in ZENHUB:
 
 **Responsibility (Task, Person):** Design of the Login wireframe and the Application based wireframe.  
 
-Time taken (#hours): 3days 
+**Time taken (#hours):** 3days 
 
-Contributions (members/percentage): Nagarjuna-100%
+**Contributions (members/percentage):** Nagarjuna-100%
 
 **CLass, Sequence, Architecture Diagrams:** They give the structure of the application by showing the classes etc. 
 
 **Responsibility (Task, Person):** Design of the Architecture, Class and Sequence diagrams. 
 
-Time taken (#hours): 3days
+**Time taken (#hours):** 3days
 
-Contributions (members/percentage): Ratnavalli-50%, Sindhuja-50%
+**Contributions (members/percentage):** Ratnavalli-50%, Sindhuja-50%
 
 **Google Geo-Location API:** This API performs a major role in our project as tracing a location is the main activity performed in any of the travel apps. 
 
@@ -316,10 +316,6 @@ Harish- 25%, Nagarjuna- 25%, Sindhuja- 25%, Ratnavalli- 25%
 **Responsibility (Task, Person)** Developing the code, designing the features and the home/login pages, adding the social media analysis etc. 
 
 **Time to be taken (estimated #hours)** By 10 more days. 
-
-**Issues/Concerns:** 
-
-As the team members are from the background of Electrical Engineering, had to put a lot of effort in each and every task to be accomplished. 
 
 **Bibliography** 
 
