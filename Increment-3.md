@@ -219,7 +219,7 @@ Here we used **UClassify Sentiment Analysis** API along with the **OpenWeatherMa
 
 In this increment, we also made use of **Google Geo Location** API where we get the current location. 
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/Location.PNG)
 
 We developed the project in ionic framework. Following are the screenshots of the app in web browser.
 
@@ -259,9 +259,11 @@ https://whispering-wildwood-11675.herokuapp.com/#/firebase
 
 Following are the screenshots of the Issues and Burndown chart in ZENHUB:
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/zenhub1.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/zenhub2.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/zenhub3.PNG)
 
 **Implementation status report:**
 
