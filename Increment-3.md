@@ -1,10 +1,10 @@
-Increment 3
+## INCREMENT 3 REPORT 
 
 **PROJECT TITLE : THE ROVER** 
 
 Module : Travel and Tourism 
 
-**PROJECT TEAM : 8**
+**PROJECT TEAM # : 8**
 
 MEMBER 1 : AVASARALA, RATNAVALLI (2)
 
@@ -69,6 +69,10 @@ This API supports more than 90 languages and can translate separate words or com
 **5)Clarifai Visual Recognition API:**
 
 This API has got the Camera feature in it through which it is possible to capture things and know the particulars about it which would be a great comfort to a travel person during his travel time. 
+
+**6)Wikitude for ionic framework:** 
+
+
 
 **Detail Design of Features (using tools)**
 
@@ -169,14 +173,13 @@ cloud.
 5.After registering, the user can login with the email and password created and
 navigate to the Home Screen
 
-
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page.jpeg)
 
 ![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page%20in%20web.png)
 
 **Login Page:**
 
-![](**https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Page.PNG)**
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Page.PNG)
 
 **Firebase Authentication:**
 
@@ -190,45 +193,109 @@ After the user logins to the app, he can make use of all the services that are m
 
 Here we used different APIs for translating text, weather information, sentimental analysis and visual recognition and below are the screenshots attached. 
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Home%20Page.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/home.jpeg)
 
 **Step 1) Visual Recognition:**
 
 Here we made use of **Clarifai** visual recognition API where we used the camera feature for capturing the images and thereby predicting the connected things, objects and any particulars to that of the image captured. 
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Visual%20Recognition.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/camera%20access.jpeg)
 
 **Step 2) Alert: Image uploaded**
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Image%20Uploaded.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/image%20uploaded%20alert.jpeg)
 
 **Step 3) Prediction performed using the Clarifai API:** 
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Clarifai%20Api.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/visual%20recognition.jpeg)
 
 **Sentiment Analysis/ Translate/ Weather API:**
 
 Here we used **UClassify Sentiment Analysis** API along with the **OpenWeatherMap** API and the **Translate Yandex API**.
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/All%20Apis.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/home%20page.jpeg)
 
 **Google Geo Location API:**
 
 In this increment, we also made use of **Google Geo Location** API where we get the current location. 
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Geo%20Location.PNG)
+![]()
+
+We developed the project in ionic framework. Following are the screenshots of the app in web browser.
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page%20in%20web.png)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/hoem%20page%20in%20web.png)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/home%20page%20web%202.png)
+ 
+**Augmented Reality:**
+
+We used wikitude SDK for ionic to get nearby restaurants and gas stations in Augumented Reality. Following are the screenshots of Augumented Reality View.
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/AR1.jpeg)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/AR2.jpeg)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/AR3.jpeg)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/AR4.jpeg)
+ 
+**2.5 Deployment:**
+
+We deployed our app to smart phone. Following are the screenshots.
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page.jpeg)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/home.jpeg)
+             
+We also deployed our service into Heroku server. 
+
+**Here is the link of app running in Heroku server.**
+
+https://whispering-wildwood-11675.herokuapp.com/#/firebase
 
 **Project Management:** 
 
 Following are the screenshots of the Issues and Burndown chart in ZENHUB:
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Zenhub%202.PNG)
+![]()
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Zenhub%201.PNG)
+![]()
 
 **Implementation status report:**
 
 **Work completed:** 
+
+**Augumented reality:** Developed augumented reality application using wikitude SDK. This feature will be get nearby restaurants and gas stations.
+
+**Responsibility (Task, Person):** Harish– Designed and implemented and feature. (100%)
+
+**Time taken (#hours):** 21 days
+
+**Changing UI:** Changed the user interface to deploy it into the mobile.
+
+**Responsibility (Task, Person):** Sindhuja and Ratnavalli- changed the user interface
+
+**Time taken (#hours):** 21 days
+
+**Contributions (members/percentage):** Ratnavalli - 50%, Sindhuja - 50%
+
+**Heroku server:** deployed the service in Heroku server and installed required dependencies.
+
+**Responsibility (Task, Person):** Nagarjuna and Sindhuja -Installed required dependencies.
+
+**Time taken (#hours):** 10 days
+
+**Contributions (members/percentage):** Nagarjuna - 50%, Sindhuja - 50%
+
+**Deploying in mobile:** deployed the application in mobile.
+
+**Responsibility (Task, Person):** Ratnavalli-deployed the app in android platform and fixed some errors in the process.
+
+**Time taken (#hours):** 3 days 
+
+**Contributions (members/percentage):** Ratnavalli - 100%.
 
 **Detailed Design Of Wireframes:** Gives us the basic layout of the application being created, i.e the basic process used to create the key structure of the page before even the content gets added. 
 
@@ -310,13 +377,13 @@ Following are the screenshots of the Issues and Burndown chart in ZENHUB:
 
 Harish- 25%, Nagarjuna- 25%, Sindhuja- 25%, Ratnavalli- 25%
 
-**Work to be completed** 
+**Concerns**
 
-**Description:** Implementing the Augmented Reality feature in our project and the Social Media Analysis to it, also integrating all the APIs to this.  
+Facing some issues while integrating the wikitude.
 
-**Responsibility (Task, Person)** Developing the code, designing the features and the home/login pages, adding the social media analysis etc. 
+**Future work:**
 
-**Time to be taken (estimated #hours)** By 10 more days. 
+Need to implement social media analysis, will be completed in 3 days.
 
 **Bibliography** 
 
