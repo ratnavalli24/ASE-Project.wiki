@@ -78,9 +78,7 @@ This API has got the Camera feature in it through which it is possible to captur
 
 Login Activity Performed:
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page.jpeg)
-
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page%20in%20web.png)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Wireframe.PNG)
 
 **Wireframe of the Page using APIs:**
 
