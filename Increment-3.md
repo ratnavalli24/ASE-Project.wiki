@@ -394,3 +394,8 @@ www.stackoverflow.com
 www.youtube.com
 
 www.ionicframework.com
+
+https://github.com/Wikitude/wikitude-sdk-samples/blob/master/08_PointOfInterest_4_SelectingPois/js/selectingpois.js
+
+www.wikitude.com
+
