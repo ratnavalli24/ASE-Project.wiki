@@ -28,23 +28,19 @@ This system has all the travel support and guidance options with augmented reali
 
 **2.3 Objective:**
 
-Our idea is to develop a web application for a particular tourist attraction and implement augmented reality on it for a better tourist experience by integrating various facilities on a single platform.
+Our idea is to develop a web application for tourist attractions and implement augmented reality on it for a better tourist experience by integrating various facilities on a single platform.
 
 **2.4  System Features:** 
 
 •The user can login using any social networking sites like google or facebook or create an account and get assistance about the places he is planning to have a tour.
 
-•Using Augmented Reality get the instant Text Translation of any text to their native languages.
+•Using Augmented Reality get the nearby attractions using the current location of the user.
 
-•Acquire the shortest distance suggestions, Transportation facilities available, estimated time of reaching and the nearby restaurants and the accommodations along their way to the destination.
+•The user can decide whether or not to visit a place by checking it's positive score on sentiment analysis API based on collected Twitter data.
 
-•Gets to know the historical and the cultural information of a monument or a place and also how would they appear in a different season or in the past years.
+•Travellers can use the inbuilt translate and visual recognition APIs when there travel to a different country or a remote location.
 
-•Travellers will never get bored during their long drives by playing educational games about their destinations.
-
-•Obtain the weather Forecast even before reaching the destination in an interactive way with augmented reality feature.
-
-**Second Increment Report**
+•Obtain the weather Forecast even before reaching the destination in an interactive way.
 
 **Existing Services/REST API**
 
@@ -82,7 +78,9 @@ This API has got the Camera feature in it through which it is possible to captur
 
 Login Activity Performed:
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Wireframe.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page.jpeg)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page%20in%20web.png)
 
 **Wireframe of the Page using APIs:**
 
@@ -120,7 +118,7 @@ The unit tests are performed using karma and jasmine plugins in Webstorm.The ste
 
 6.Now create three test cases in an angular js file.
 
-7.We have created test cases for username and password to check if the username is empty, the password is empty and both username, the password are empty.
+7.We have created test cases for username and password to check if the username is empty, the password is empty and both username, the password is empty.
 
 8.Test cases are executed through the karma.conf.js file and results are executed in the console
 
@@ -173,7 +171,10 @@ cloud.
 5.After registering, the user can login with the email and password created and
 navigate to the Home Screen
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login-Register.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page.jpeg)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page%20in%20web.png)
 
 **Login Page:**
 
