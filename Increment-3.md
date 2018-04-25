@@ -179,7 +179,7 @@ navigate to the Home Screen
 
 **Login Page:**
 
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%202/Documentation/Login%20Page.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Increment%203/Documentation/login%20page.jpeg)
 
 **Firebase Authentication:**
 
