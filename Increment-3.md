@@ -72,7 +72,7 @@ This API has got the Camera feature in it through which it is possible to captur
 
 **6)Wikitude for ionic framework:** 
 
-
+Wikitude is a mobile augmented reality (AR) technology provider. Wikitude initially focused on providing location-based augmented reality experiences through the Wikitude World Browser App. The Wikitude SDK is the company's core product. The SDK includes image recognition & tracking, 3D model rendering, video overlay, location based AR, and SLAM technology (Simultaneous Localization And Mapping) which enables object recognition and tracking, as well as markerless instant tracking.
 
 **Detail Design of Features (using tools)**
 
