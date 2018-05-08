@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Cover.PNG)
 
 **Acknowledgement Statement :**
 
@@ -40,29 +40,29 @@ difficulties while travelling.
 
 In developing our application, we have made use of Agile Methodology Software Development lifecycle. The initial step was to divide the project into three increments where specific tasks were assigned to each team members. After the tasks are completed, burndown charts are generated randomly through which the project progress can be observed clearly. We made use of ZenHub for the project management. For every increment, we have assigned milestones and issues among team members for better management.
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Project%20plan.PNG)
 
 **4.1 Zen hub Issues and Burndown Charts :**
 
 **4.1.1 Project Increment 1:**
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Inc1.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Inc1.1.PNG)
 
 **4.1.2 Project Increment 2:**   
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Inc2.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Inc2.1.PNG)
 
 **4.1.3 Project Increment 3:**
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Inc3.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Inc3.1.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Inc3.2.PNG)
 
 **5. Technologies Used and Internal Flow of System:**      
    
@@ -110,23 +110,21 @@ In developing our application, we have made use of Agile Methodology Software De
 
 **5.2 Architecture Diagram :**
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Architecture.PNG)
 
 **5.3 Class Diagram:**
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Class.PNG)
 
 **5.4 Sequence Diagram:**   
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Sequence.PNG)
 
 **6. Detail Design of Features:**     
 
 **6.1 Wireframes:**
 
-![]()
-
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Wireframes.PNG)
 
 **7. How to Use “The Rover” App:**
 
@@ -134,49 +132,49 @@ In developing our application, we have made use of Agile Methodology Software De
 
 Here the user can register and login to the application directly by entering his credentials :
 
-![]() 
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/LoginRegister.PNG) 
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/LoginRegister2.PNG)
 
 **7.2 Home Page :**
 
 This is the home page of the application where we can see all the 4 APIs integrated. 
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/HomePage.PNG)
 
 **7.3 Visual Recognition :**
 
 Here we made use of Clarifai API where camera feature is applied for capturing the images which predicts the connected things, objects and any particulars of the image uploaded.
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Visual.PNG)
 
 **7.4 Sentiment Analysis :**
 
 The Uclassify Sentiment Analysis API analyses the text entered in terms of positive and negative percentage which collects the data from twitter. 
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Sentiment.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Sentiment2.PNG)
 
 **7.5 Weather Prediction :**
 
 We made use of OpenWeatherMap API which predicts the weather of current location as well the desired location. 
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Weather.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Weather1.1.PNG)
 
 **7.6 Augmented Reality in “THE ROVER” :**
 
 Wikitude SDK for ionic is used to get nearby restaurants and gas stations in Augumented Reality. Following are the screenshots of Augumented Reality View.
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/AR1.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/AR2.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/AR3.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/AR4.PNG)
 
 **8. Testing:**
 
@@ -186,21 +184,23 @@ Wikitude SDK for ionic is used to get nearby restaurants and gas stations in Aug
 
 • We can see the results, grades and statistics of the application from the Yslow.
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/YSlow1.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/YSlow2.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/YSlow3.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/YSlow4.PNG)
 
 **8.2 Unit Test Cases :**
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Test%20cases.PNG)
 
 **Karma & Jasmine Unit Test Cases :**
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Karma%20%26%20Jasmine%201.PNG)
+
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Karma%20%26%20Jasmine%202.PNG)
 
 **9. Related Information:**
 
@@ -218,7 +218,7 @@ Wikitude SDK for ionic is used to get nearby restaurants and gas stations in Aug
 
 **10.1 Contribution:**
 
-![]()
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Contribution.PNG)
 
 **10.2 Project Final Evaluation:** 
 
