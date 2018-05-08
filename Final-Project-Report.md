@@ -1,3 +1,5 @@
+![]()
+
 **Acknowledgement Statement :**
 
 The work has been completed under the guidance of Dr. Yugi Lee and TAs (Rohith Nagulapati, Sidrah Junaid, Nageswara Nandigam) in CS5551 Advanced Software Engineering, University of Missouri -Kansas City), Spring 2018.
@@ -38,13 +40,29 @@ difficulties while travelling.
 
 In developing our application, we have made use of Agile Methodology Software Development lifecycle. The initial step was to divide the project into three increments where specific tasks were assigned to each team members. After the tasks are completed, burndown charts are generated randomly through which the project progress can be observed clearly. We made use of ZenHub for the project management. For every increment, we have assigned milestones and issues among team members for better management.
 
+![]()
+
 **4.1 Zen hub Issues and Burndown Charts :**
 
 **4.1.1 Project Increment 1:**
 
+![]()
+
+![]()
+
 **4.1.2 Project Increment 2:**   
 
+![]()
+
+![]()
+
 **4.1.3 Project Increment 3:**
+
+![]()
+
+![]()
+
+![]()
 
 **5. Technologies Used and Internal Flow of System:**      
    
@@ -68,7 +86,6 @@ In developing our application, we have made use of Agile Methodology Software De
 
 • JavaScript
 
-
 **Back End :**
 
 • NodeJS
@@ -91,16 +108,25 @@ In developing our application, we have made use of Agile Methodology Software De
  
 • Wikitude for ionic framework 
 
-
 **5.2 Architecture Diagram :**
+
+![]()
 
 **5.3 Class Diagram:**
 
+![]()
+
 **5.4 Sequence Diagram:**   
+
+![]()
 
 **6. Detail Design of Features:**     
 
 **6.1 Wireframes:**
+
+![]()
+
+![]()
 
 **7. How to Use “The Rover” App:**
 
@@ -108,25 +134,49 @@ In developing our application, we have made use of Agile Methodology Software De
 
 Here the user can register and login to the application directly by entering his credentials :
 
+![]() 
+
+![]()
+
 **7.2 Home Page :**
 
 This is the home page of the application where we can see all the 4 APIs integrated. 
+
+![]()
 
 **7.3 Visual Recognition :**
 
 Here we made use of Clarifai API where camera feature is applied for capturing the images which predicts the connected things, objects and any particulars of the image uploaded.
 
+![]()
+
 **7.4 Sentiment Analysis :**
 
 The Uclassify Sentiment Analysis API analyses the text entered in terms of positive and negative percentage which collects the data from twitter. 
+
+![]()
+
+![]()
 
 **7.5 Weather Prediction :**
 
 We made use of OpenWeatherMap API which predicts the weather of current location as well the desired location. 
 
+![]()
+
+![]()
+
 **7.6 Augmented Reality in “THE ROVER” :**
 
 Wikitude SDK for ionic is used to get nearby restaurants and gas stations in Augumented Reality. Following are the screenshots of Augumented Reality View.
+
+![]()
+
+![]()
+
+![]()
+
+![]()
 
 **8. Testing:**
 
@@ -136,9 +186,21 @@ Wikitude SDK for ionic is used to get nearby restaurants and gas stations in Aug
 
 • We can see the results, grades and statistics of the application from the Yslow.
 
+![]()
+
+![]()
+
+![]()
+
+![]()
+
 **8.2 Unit Test Cases :**
 
+![]()
+
 **Karma & Jasmine Unit Test Cases :**
+
+![]()
 
 **9. Related Information:**
 
@@ -155,6 +217,8 @@ Wikitude SDK for ionic is used to get nearby restaurants and gas stations in Aug
 **10. Project Management:**
 
 **10.1 Contribution:**
+
+![]()
 
 **10.2 Project Final Evaluation:** 
 
