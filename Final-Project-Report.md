@@ -1,4 +1,4 @@
-![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Cover.PNG)
+![](https://github.com/ratnavalli24/ASE-Project/blob/master/Final%20Project/Documentation/Cover%20Edited.PNG)
 
 **Acknowledgement Statement :**
 
